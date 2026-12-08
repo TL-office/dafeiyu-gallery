@@ -12,6 +12,10 @@ Q版大肥鱼的动图收藏柜，由 [@t_l_office](https://x.com/t_l_office) �
 
 | 文件 | 名称 |
 | --- | --- |
+| food-guard.gif | 护食的小家伙（X 原帖） |
+| sidewalk.gif | 人行道散步（X 原帖） |
+| snow-morning.gif | 雪天早安（X 原帖） |
+| monday-sleepy.gif | 周一没睡醒（X 原帖） |
 | arcade.gif | 霓虹街机大肥鱼 |
 | shy.gif | 害羞大肥鱼 |
 | pocky.gif | 满嘴 Pocky |
