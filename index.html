@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大肥鱼表情包小站 🐳</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(180deg, #eaf6ff 0%, #fdfdff 100%);
+    color: #23405c;
+    min-height: 100vh;
+  }
+  header { text-align: center; padding: 40px 16px 8px; }
+  header h1 { font-size: 2rem; letter-spacing: 2px; }
+  header p { margin-top: 8px; color: #6b8cae; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 18px;
+    max-width: 1000px;
+    margin: 28px auto 48px;
+    padding: 0 16px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(35, 64, 92, .10);
+    text-align: center;
+    padding-bottom: 12px;
+  }
+  .card img { width: 100%; height: 220px; object-fit: cover; display: block; background: #dfeefb; }
+  .card h3 { font-size: 1rem; margin: 10px 8px 4px; }
+  .card a { color: #2f7fc4; font-size: .85rem; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  footer { text-align: center; color: #9db8d2; font-size: .85rem; padding-bottom: 28px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🐳 大肥鱼表情包小站</h1>
+  <p>Q版大肥鱼的动图收藏柜 · by @t_l_office</p>
+</header>
+<main class="grid" id="grid"></main>
+<footer>持续更新中 · 每次有新作品就会添进来</footer>
+<script>
+  const items = [
+    ["arcade.gif", "霓虹街机大肥鱼"],
+    ["shy.gif", "害羞大肥鱼"],
+    ["pocky.gif", "满嘴 Pocky"],
+    ["laundry-basket.gif", "抱着洗衣篮打瞌睡"],
+    ["laundry-top.gif", "坐在洗衣机上"],
+    ["pixel-laundry.gif", "洗衣机像素版（清晰版）"],
+    ["watergun.gif", "水枪滋水"],
+    ["spray.gif", "原枪喷水"],
+    ["bounce.gif", "兴奋蹦跳"],
+    ["worship.gif", "众人膜拜大肥鱼"]
+  ];
+  const grid = document.getElementById("grid");
+  for (const [file, name] of items) {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `<img src="${file}" alt="${name}" loading="lazy">
+      <h3>${name}</h3>
+      <a href="${file}" download>下载 GIF</a>`;
+    grid.appendChild(card);
+  }
+</script>
+</body>
+</html>
