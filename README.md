@@ -12,10 +12,22 @@ Q版大肥鱼的动图收藏柜，由 [@t_l_office](https://x.com/t_l_office) �
 
 | 文件 | 名称 |
 | --- | --- |
+| tricycle.gif | 骑小红三轮车（散发大肥鱼·安全裤） |
 | food-guard.gif | 护食的小家伙（X 原帖） |
 | sidewalk.gif | 人行道散步（X 原帖） |
 | snow-morning.gif | 雪天早安（X 原帖） |
 | monday-sleepy.gif | 周一没睡醒（X 原帖） |
+| park.gif | 带鲸鲸去公园玩（X 原帖） |
+| ohjing.gif | 哦哦哦鲸鲸（X 原帖） |
+| shoe.gif | 鱼鱼钻进鞋里（X 原帖） |
+| leghug.gif | 抱大腿的哦鲸鲸（X 原帖） |
+| doorpeek.gif | 门口探头的哦鲸鲸（X 原帖） |
+| welcome-home.gif | 回家就抱腿（X 原帖） |
+| miku.gif | miku 大肥鱼（X 原帖） |
+| angel.gif | 偷穿天使装（X 原帖） |
+| streetstyle.gif | 偷穿街头装（X 原帖） |
+| tifa.gif | 偷穿蒂法装（X 原帖） |
+| tuesday.gif | 周二早安（X 原帖） |
 | arcade.gif | 霓虹街机大肥鱼 |
 | shy.gif | 害羞大肥鱼 |
 | pocky.gif | 满嘴 Pocky |
