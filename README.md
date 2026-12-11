@@ -12,6 +12,8 @@ Q版大肥鱼的动图收藏柜，由 [@t_l_office](https://x.com/t_l_office) �
 
 | 文件 | 名称 |
 | --- | --- |
+| maid-sing.gif | 哥特女仆唱歌打拍子（非Q版大肥鱼） |
+| scold.gif | 伸食指训话 |
 | tricycle.gif | 骑小红三轮车（散发大肥鱼·安全裤） |
 | food-guard.gif | 护食的小家伙（X 原帖） |
 | sidewalk.gif | 人行道散步（X 原帖） |
@@ -42,3 +44,7 @@ Q版大肥鱼的动图收藏柜，由 [@t_l_office](https://x.com/t_l_office) �
 ## 更新方法
 
 把新 GIF 放进仓库根目录，再在 `index.html` 的 `items` 列表里加一行，就会自动出现在页面上。
+
+## 许可证
+
+本仓库内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可证，详见 [LICENSE](LICENSE)。使用时请署名 TL-office（@t_l_office）。
