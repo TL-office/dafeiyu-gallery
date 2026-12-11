@@ -12,6 +12,7 @@ Q版大肥鱼的动图收藏柜，由 [@t_l_office](https://x.com/t_l_office) �
 
 | 文件 | 名称 |
 | --- | --- |
+| christmas-santa.gif | 圣诞偷穿（Q版大肥鱼） |
 | maid-sing.gif | 哥特女仆唱歌打拍子（非Q版大肥鱼） |
 | scold.gif | 伸食指训话 |
 | tricycle.gif | 骑小红三轮车（散发大肥鱼·安全裤） |
